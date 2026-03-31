@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Haker Hai Bhai Haker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;700&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="theme-matrix">
+    <canvas id="matrix-rain" aria-hidden="true"></canvas>
+
+    <div class="noise-layer" aria-hidden="true"></div>
+    <div class="vignette-layer" aria-hidden="true"></div>
+
+    <main class="app-shell">
+      <section class="hero-panel">
+        <div class="hero-copy">
+          <p class="eyebrow">Simulation Only</p>
+          <h1>Cyber Breach Interface</h1>
+          <p class="hero-text">
+            A theatrical command-line experience built for demos, UI practice,
+            and pure terminal energy. No real hacking. Just immaculate drama.
+          </p>
+        </div>
+
+        <div class="status-grid">
+          <article class="status-card">
+            <span class="status-label">Threat Level</span>
+            <strong id="threat-level">Elevated</strong>
+          </article>
+          <article class="status-card">
+            <span class="status-label">Signal</span>
+            <strong id="signal-status">Stable</strong>
+          </article>
+          <article class="status-card">
+            <span class="status-label">Node Count</span>
+            <strong id="node-count">24</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="terminal-window" aria-label="Fake hacking terminal">
+        <header class="terminal-header">
+          <div class="window-dots" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+
+          <div class="terminal-title">
+            <span class="terminal-title-main">root@blacksite</span>
+            <span class="terminal-title-sub">secure breach simulator</span>
+          </div>
+
+          <div class="theme-switcher" aria-label="Theme mode selector">
+            <button class="theme-button active" data-theme="matrix" type="button">
+              Matrix
+            </button>
+            <button class="theme-button" data-theme="alert" type="button">
+              Red Alert
+            </button>
+            <button class="theme-button" data-theme="ice" type="button">
+              Blue Cyber
+            </button>
+          </div>
+        </header>
+
+        <div class="terminal-meta">
+          <span id="system-status">STATUS: BOOTING</span>
+          <span>MODE: VISUAL SIMULATION</span>
+          <span id="path-display">PATH: /</span>
+        </div>
+
+        <section class="terminal-body" id="terminal-output" aria-live="polite"></section>
+
+        <form class="terminal-input-row" id="terminal-form" autocomplete="off">
+          <label class="prompt" for="command-input">visitor@sim</label>
+          <span class="prompt-separator">:</span>
+          <span class="current-path" id="prompt-path">/</span>
+          <span class="prompt-symbol">$</span>
+          <input
+            id="command-input"
+            name="command"
+            type="text"
+            spellcheck="false"
+            autocapitalize="off"
+            autocomplete="off"
+            placeholder="type 'help' to begin"
+            aria-label="Terminal command input"
+          />
+        </form>
+
+        <div class="quick-commands">
+          <button type="button" data-command="help">help</button>
+          <button type="button" data-command="scan">scan</button>
+          <button type="button" data-command="hack">hack</button>
+          <button type="button" data-command="trace target">trace target</button>
+          <button type="button" data-command="crack password">crack password</button>
+          <button type="button" data-command="ls">ls</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
